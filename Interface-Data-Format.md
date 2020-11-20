@@ -4,8 +4,8 @@
 
 - vm传入数据：
 
-`[len(2),flag(1),null(1),string(len)]+`
+  `[len(2),flag(1),null(1),string(len)]+`
 
 - vm返回数据
 
-`len[len(2),flag(1),null(1),string(len)]+`
+  `len[len(2),flag(1),null(1),string(len)]+`
