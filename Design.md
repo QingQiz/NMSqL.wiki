@@ -1,3 +1,3 @@
 ## overflow page
 
-see https://github.com/QingQiz/NMSqL/issues/36
+see [#36](https://github.com/QingQiz/NMSqL/issues/36)
