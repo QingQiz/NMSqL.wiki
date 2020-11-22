@@ -14,4 +14,4 @@ see [#36](https://github.com/QingQiz/NMSqL/issues/36)
 
 - vm返回数据
 
-  `len[len(2),flag(1),null(1),string(len)]+`
+  `len(4)[len(2),flag(1),null(1),string(len)]+`
